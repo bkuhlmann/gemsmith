@@ -16,7 +16,6 @@ test/Gemfile
 test/LICENSE.adoc
 test/README.adoc
 test/Rakefile
-test/VERSIONS.adoc
 test/bin/console
 test/bin/docker/build
 test/bin/docker/console

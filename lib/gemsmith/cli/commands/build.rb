@@ -17,7 +17,6 @@ module Gemsmith
           Builders::Documentation::Readme,
           Rubysmith::Builders::Documentation::Citation,
           Rubysmith::Builders::Documentation::License,
-          Rubysmith::Builders::Documentation::Version,
           Rubysmith::Builders::Git::Setup,
           Builders::Git::Ignore,
           Rubysmith::Builders::Git::Safe,
