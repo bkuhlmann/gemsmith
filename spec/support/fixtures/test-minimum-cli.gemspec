@@ -12,7 +12,7 @@ Gem::Specification.new do |spec|
     "rubygems_mfa_required" => "true"
   }
 
-  spec.required_ruby_version = ">= 4.0"
+  spec.required_ruby_version = ">= 4.1"
 
   spec.add_dependency "cogger", "~> 2.3"
   spec.add_dependency "containable", "~> 2.5"
