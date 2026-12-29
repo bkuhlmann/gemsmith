@@ -24,7 +24,7 @@ Gem::Specification.new do |spec|
 
   spec.required_ruby_version = ">= 4.1"
 
-  spec.add_dependency "cogger", "~> 2.3"
+  spec.add_dependency "cogger", "~> 3.0"
   spec.add_dependency "containable", "~> 3.0"
   spec.add_dependency "core", "~> 4.0"
   spec.add_dependency "dry-monads", "~> 1.11"
