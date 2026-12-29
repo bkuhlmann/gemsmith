@@ -29,7 +29,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "core", "~> 4.0"
   spec.add_dependency "dry-monads", "~> 1.11"
   spec.add_dependency "dry-schema", "~> 1.17"
-  spec.add_dependency "etcher", "~> 4.3"
+  spec.add_dependency "etcher", "~> 5.0"
   spec.add_dependency "infusible", "~> 6.0"
   spec.add_dependency "milestoner", "~> 23.0"
   spec.add_dependency "refinements", "~> 15.0"

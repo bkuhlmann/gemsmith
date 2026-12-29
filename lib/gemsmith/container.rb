@@ -17,8 +17,8 @@ module Gemsmith
       model = Rubysmith::Configuration::Model
 
       Etcher::Registry.new(contract:, model:)
-                      .add_loader(:yaml, self[:defaults_path])
-                      .add_loader(:yaml, self[:xdg_config].active)
+                      .add_loader(:yaml, as: :defaults, with: self[:defaults_path])
+                      .add_loader(:yaml, as: :xdg, with: self[:xdg_config].active)
                       .add_transformer(Rubysmith::Configuration::Transformers::GitHubUser.new)
                       .add_transformer(Rubysmith::Configuration::Transformers::GitEmail.new)
                       .add_transformer(Rubysmith::Configuration::Transformers::GitUser.new)
