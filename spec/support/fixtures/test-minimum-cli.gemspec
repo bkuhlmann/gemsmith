@@ -22,7 +22,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "refinements", "~> 15.0"
   spec.add_dependency "runcom", "~> 14.0"
   spec.add_dependency "sod", "~> 2.0"
-  spec.add_dependency "spek", "~> 5.0"
+  spec.add_dependency "spek", "~> 6.0"
   spec.add_dependency "zeitwerk", "~> 2.8"
 
   spec.bindir = "exe"
