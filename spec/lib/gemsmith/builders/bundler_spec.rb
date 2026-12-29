@@ -61,7 +61,7 @@ RSpec.describe Gemsmith::Builders::Bundler do
           group :tools do
             gem "amazing_print", "~> 3.0"
             gem "debug", "~> 1.13"
-            gem "irb-kit", "~> 2.2"
+            gem "irb-kit", "~> 3.0"
             gem "repl_type_completor", "~> 0.1"
           end
         CONTENT
